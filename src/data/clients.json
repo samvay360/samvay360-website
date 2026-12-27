@@ -1,0 +1,43 @@
+[
+  {
+    "name": "GK Components"
+  },
+  {
+    "name": "PGVCL"
+  },
+  {
+    "name": "SP Buildcon"
+  },
+  {
+    "name": "Sky Enterprise"
+  },
+  {
+    "name": "Ananta Extrusion"
+  },
+  {
+    "name": "Ram Krushna Extrusion"
+  },
+  {
+    "name": "KB Ispat",
+    "logo": "/clients/kb-ispat.png",
+    "onDark": true
+  },
+  {
+    "name": "Structonix"
+  },
+  {
+    "name": "Pixit"
+  },
+  {
+    "name": "Lord Aluminium"
+  },
+  {
+    "name": "WindowPalace"
+  },
+  {
+    "name": "PPCA"
+  },
+  {
+    "name": "Alum Section Repairs"
+  }
+]

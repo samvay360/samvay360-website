@@ -10,6 +10,7 @@ import caseStudiesJson from "@/data/case-studies.json";
 import servicesJson from "@/data/services.json";
 import journeyJson from "@/data/journey.json";
 import testimonialsJson from "@/data/testimonials.json";
+import clientsJson from "@/data/clients.json";
 import alu360Json from "@/data/alu360.json";
 
 /*
@@ -105,6 +106,8 @@ export type JourneyStep = {
 };
 
 export type Testimonial = { quote: string; name: string; role: string; business: string };
+
+export type Client = { name: string; logo?: string; onDark?: boolean };
 
 export type Alu360Content = {
   hero: { eyebrow: string; name: string; tagline: string; description: string };
@@ -220,6 +223,13 @@ export function getTestimonials(): Promise<Testimonial[]> {
     groq`*[_type == "testimonial"] | order(order asc){ quote, name, role, business }`,
     () => testimonialsJson as Testimonial[],
   );
+}
+
+export function getClients(): Promise<Client[]> {
+  return fromSanity<Client[]>(
+    groq`*[_type == "client"] | order(order asc){ name, "logo": logo.asset->url, onDark }`,
+    () => clientsJson as Client[],
+  ).then((clients) => (clients.length ? clients : (clientsJson as Client[])));
 }
 
 export function getAlu360(): Promise<Alu360Content> {

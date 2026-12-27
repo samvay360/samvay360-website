@@ -30,7 +30,8 @@
       "Bundle management: create bundles, generate Code 128 barcodes, print and reprint labels, track Produced or Dispatched status",
       "Inventory: real-time stock, section-wise and bundle-wise tracking, production versus dispatch reconciliation",
       "Dispatch: dispatch processing, history and date-filtered reports",
-      "Reporting: daily, monthly and custom-range reports with a dashboard of operational KPIs"
+      "Reporting: daily, monthly and custom-range reports with a dashboard of operational KPIs",
+      "Alu360 Stock edition for fabricators: stock by colour and bundle, dispatch challans, powder coating job cards and an owner dashboard"
     ],
     "stack": [
       "Next.js",
@@ -146,5 +147,81 @@
     ],
     "roles": [],
     "outcomes": []
+  },
+  "extru360": {
+    "overview": "Extru360 is being built to follow aluminium from scrap to customer dispatch, keeping the heat number and grade traceable along the way. It is designed to run on the factory's own local network.",
+    "sector": "Aluminium extrusion",
+    "stack": [
+      "Next.js",
+      "Prisma",
+      "PostgreSQL"
+    ],
+    "year": "2026",
+    "challenge": "",
+    "outcome": "",
+    "highlights": [
+      "Scrap and raw material receipts with lot-wise ledgers",
+      "Melts recorded from start to finish under one heat number",
+      "Billet and dross stock",
+      "Logins, roles, approvals for stock changes and printable reports"
+    ],
+    "workflow": [
+      "Receive scrap and raw material",
+      "Run and finish a melt",
+      "Record billets and dross",
+      "Extrusion, bundles and orders (planned)"
+    ],
+    "images": [
+      {
+        "src": "/projects/extru360/1.jpg",
+        "alt": "Home: stock summary and melt in progress (sample data)",
+        "caption": "Home: stock summary and melt in progress (sample data)"
+      },
+      {
+        "src": "/projects/extru360/2.jpg",
+        "alt": "Scrap lots and stock in kg (sample data)",
+        "caption": "Scrap lots and stock in kg (sample data)"
+      },
+      {
+        "src": "/projects/extru360/3.jpg",
+        "alt": "Melts by heat number (sample data)",
+        "caption": "Melts by heat number (sample data)"
+      },
+      {
+        "src": "/projects/extru360/4.jpg",
+        "alt": "Printable stock reports",
+        "caption": "Printable stock reports"
+      }
+    ]
+  },
+  "smartreports": {
+    "overview": "SmartReports lets a non-technical user answer questions about a smart-meter rollout without writing queries. It is at prototype stage.",
+    "sector": "Smart metering",
+    "year": "2026",
+    "challenge": "",
+    "outcome": "",
+    "highlights": [
+      "Ready templates for common questions",
+      "Live table and chart preview",
+      "Row-by-row matching of two files",
+      "Saved reports managed from Settings"
+    ],
+    "images": [
+      {
+        "src": "/projects/smartreports/1.jpg",
+        "alt": "Build a report with a live preview (made-up figures)",
+        "caption": "Build a report with a live preview (made-up figures)"
+      },
+      {
+        "src": "/projects/smartreports/2.jpg",
+        "alt": "Match two files and check the match rate (made-up figures)",
+        "caption": "Match two files and check the match rate (made-up figures)"
+      },
+      {
+        "src": "/projects/smartreports/3.jpg",
+        "alt": "Saved reports managed from Settings",
+        "caption": "Saved reports managed from Settings"
+      }
+    ]
   }
 }

@@ -9,6 +9,7 @@ import { IconBox, IconDocument, IconGlobe, IconLayers } from "@/components/icons
 import { Journey } from "@/components/journey";
 import { Testimonials } from "@/components/testimonials";
 import { Faq } from "@/components/faq";
+import { TrustedBy } from "@/components/trusted-by";
 import { getFaq, getHome, type HomeCard } from "@/lib/content";
 
 const iconMap = {
@@ -103,6 +104,8 @@ export default async function Home() {
           <Marquee items={home.builtFor} light />
         </div>
       </section>
+
+      <TrustedBy />
 
       {/* Manifesto */}
       <section className="mx-auto max-w-5xl px-6 py-28 sm:py-40">

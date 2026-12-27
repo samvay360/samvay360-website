@@ -22,6 +22,7 @@ const services = read("services.json");
 const journey = read("journey.json");
 const testimonials = read("testimonials.json");
 const alu360 = read("alu360.json");
+const clients = read("clients.json");
 
 let keyCounter = 0;
 const key = () => `k${(keyCounter++).toString(36)}`;
@@ -136,6 +137,17 @@ journey.forEach((j, i) =>
 );
 
 testimonials.forEach((t, i) => docs.push({ _id: `testimonial-${i + 1}`, _type: "testimonial", ...t, order: (i + 1) * 10 }));
+
+clients.forEach((c, i) =>
+  docs.push({
+    _id: `client-${i + 1}`,
+    _type: "client",
+    name: c.name,
+    onDark: Boolean(c.onDark),
+    ...(c.logo ? { logo: { _type: "image", _sanityAsset: asset(c.logo) } } : {}),
+    order: (i + 1) * 10,
+  }),
+);
 
 // Drop undefined values so the import file stays clean.
 const out = docs.map((d) => JSON.stringify(d, (_k, v) => (v === undefined ? undefined : v))).join("\n") + "\n";

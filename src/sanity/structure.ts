@@ -24,4 +24,5 @@ export const structure: StructureResolver = (S) =>
       S.documentTypeListItem("faq").title("FAQs"),
       S.documentTypeListItem("journeyEntry").title("Journey"),
       S.documentTypeListItem("testimonial").title("Testimonials"),
+      S.documentTypeListItem("client").title("Clients"),
     ]);

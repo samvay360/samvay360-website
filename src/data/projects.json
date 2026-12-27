@@ -11,7 +11,58 @@
       "Quotations & Invoicing"
     ],
     "href": "/products/alu360",
-    "status": "Live"
+    "status": "Live",
+    "image": "/projects/alu360.jpg",
+    "imageAlt": "Alu360 reports screen with sample figures"
+  },
+  {
+    "id": "extru360",
+    "type": "Product",
+    "name": "Extru360",
+    "tagline": "Scrap to Dispatch for Extrusion Plants",
+    "description": "A system that follows aluminium from scrap to customer dispatch with heat number and grade traceability. The foundry stage is being built first; extrusion, bundles and orders follow.",
+    "tags": [
+      "Extrusion",
+      "Foundry",
+      "Traceability",
+      "Next.js",
+      "PostgreSQL"
+    ],
+    "href": "/projects/extru360",
+    "status": "In development",
+    "image": "/projects/extru360/1.jpg",
+    "imageAlt": "Extru360 home screen with sample stock"
+  },
+  {
+    "id": "smartreports",
+    "type": "Product",
+    "name": "SmartReports",
+    "tagline": "Reports Without Writing Queries",
+    "description": "A report builder for smart-meter rollout data: start from a ready template, choose rows, columns and dates, and see the table and chart change as you go.",
+    "tags": [
+      "Reporting",
+      "Dashboards",
+      "No-code",
+      "Smart metering"
+    ],
+    "href": "/projects/smartreports",
+    "status": "Prototype",
+    "image": "/projects/smartreports/1.jpg",
+    "imageAlt": "SmartReports builder with made-up figures"
+  },
+  {
+    "id": "whatsapp-payslip-sender",
+    "type": "Solution",
+    "name": "WhatsApp Payslip Sender",
+    "tagline": "Payslips on WhatsApp",
+    "description": "A small, focused module that sends employees their payslips on WhatsApp, so nobody has to forward them one by one.",
+    "tags": [
+      "WhatsApp",
+      "Payroll",
+      "Automation"
+    ],
+    "href": "/contact",
+    "status": "Client project"
   },
   {
     "id": "extrusion-inventory",
@@ -44,7 +95,7 @@
     "type": "Solution",
     "name": "Aluminium Stock Management",
     "tagline": "Production to Dispatch",
-    "description": "Inventory and dispatch system for aluminium section factories: barcode bundles, real-time stock deduction, role-based access and reports.",
+    "description": "Inventory and dispatch system for aluminium section factories: barcode bundles, real-time stock deduction, role-based access and reports. Its fabricator edition, Alu360 Stock, covers stock by colour, delivery challans and powder coating job cards.",
     "tags": [
       "Manufacturing",
       "Barcode Tracking",
@@ -52,7 +103,7 @@
       "Supabase"
     ],
     "href": "/projects/aluminium-stock-management",
-    "status": "2024",
+    "status": "Client project",
     "image": "/projects/aluminium-stock-management/1.jpg",
     "imageAlt": "Aluminium Stock Management dashboard"
   },

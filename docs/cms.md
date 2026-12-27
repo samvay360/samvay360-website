@@ -16,6 +16,7 @@ Until Sanity is connected, the site reads the JSON files in `src/data`, so nothi
 | FAQs | Home page or Services page FAQ (pick with "Show on") |
 | Journey | The "How we got here" timeline on the home page |
 | Testimonials | Quote cards on the home page (hidden while the list is empty) |
+| Clients | "Trusted by" logos on the home page |
 
 Lists are sorted by their **Order** field, lowest first.
 
