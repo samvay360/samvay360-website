@@ -34,13 +34,37 @@
         "Web apps, mobile apps and admin panels"
       ],
       "examples": [
-        { "name": "Aluminium Stock Management", "href": "/projects/aluminium-stock-management" },
-        { "name": "Extrusion Inventory", "href": "/projects/extrusion-inventory" },
-        { "name": "BrokersNet", "href": "/projects/brokersnet" }
+        {
+          "name": "Aluminium Stock Management",
+          "href": "/projects/aluminium-stock-management"
+        },
+        {
+          "name": "Extrusion Inventory",
+          "href": "/projects/extrusion-inventory"
+        },
+        {
+          "name": "BrokersNet",
+          "href": "/projects/brokersnet"
+        },
+        {
+          "name": "Extru360",
+          "href": "/projects/extru360"
+        },
+        {
+          "name": "SmartReports",
+          "href": "/projects/smartreports"
+        }
       ],
       "images": [
-        { "src": "/projects/aluminium-stock-management/1.jpg", "alt": "Stock and dispatch dashboard built for an aluminium factory" },
-        { "src": "/projects/brokersnet/1.jpg", "alt": "BrokersNet real estate app", "phone": true }
+        {
+          "src": "/projects/aluminium-stock-management/1.jpg",
+          "alt": "Stock and dispatch dashboard built for an aluminium factory"
+        },
+        {
+          "src": "/projects/brokersnet/1.jpg",
+          "alt": "BrokersNet real estate app",
+          "phone": true
+        }
       ]
     },
     {
@@ -55,7 +79,12 @@
         "Plain-language search across files, orders and chats",
         "AI drafts for quotes, replies and reports, approved by a person"
       ],
-      "flow": ["Photo of a bill", "AI reads the fields", "You check it", "Saved to your system"]
+      "flow": [
+        "Photo of a bill",
+        "AI reads the fields",
+        "You check it",
+        "Saved to your system"
+      ]
     },
     {
       "id": "automations",
@@ -69,7 +98,18 @@
         "Daily and weekly reports sent automatically",
         "Data kept in sync between the tools you already use"
       ],
-      "flow": ["New order", "Team notified on WhatsApp", "Stock updated", "Evening report sent"]
+      "flow": [
+        "New order",
+        "Team notified on WhatsApp",
+        "Stock updated",
+        "Evening report sent"
+      ],
+      "examples": [
+        {
+          "name": "WhatsApp Payslip Sender",
+          "href": "/services#work"
+        }
+      ]
     },
     {
       "id": "iot",
@@ -83,7 +123,12 @@
         "Camera and security systems connected to an app",
         "Hardware prototypes with the software to run them"
       ],
-      "flow": ["Sensor or machine", "Device sends data", "Cloud dashboard", "Alert on your phone"]
+      "flow": [
+        "Sensor or machine",
+        "Device sends data",
+        "Cloud dashboard",
+        "Alert on your phone"
+      ]
     },
     {
       "id": "websites",
@@ -98,13 +143,40 @@
         "Changes and updates after launch"
       ],
       "examples": [
-        { "name": "KBBuildChem", "href": "https://www.kbbuildchem.com/" },
-        { "name": "Structonix", "href": "https://www.structonix.net/" },
-        { "name": "Alum Section Repairs", "href": "https://alumsectionrepairs.co.in/" }
+        {
+          "name": "KBBuildChem",
+          "href": "https://www.kbbuildchem.com/"
+        },
+        {
+          "name": "Structonix",
+          "href": "https://www.structonix.net/"
+        },
+        {
+          "name": "Alum Section Repairs",
+          "href": "https://alumsectionrepairs.co.in/"
+        },
+        {
+          "name": "Lord Aluminium",
+          "href": "https://www.lordaluminium.in/"
+        },
+        {
+          "name": "K2K Holidays",
+          "href": "https://k2kholidays.in/"
+        },
+        {
+          "name": "Pixitt.agency",
+          "href": "https://pixitt-agency-vjcv.vercel.app/"
+        }
       ],
       "images": [
-        { "src": "/projects/kb-buildchem.jpg", "alt": "KBBuildChem website homepage" },
-        { "src": "/projects/structonix.jpg", "alt": "Structonix website homepage" }
+        {
+          "src": "/projects/kb-buildchem.jpg",
+          "alt": "KBBuildChem website homepage"
+        },
+        {
+          "src": "/projects/structonix.jpg",
+          "alt": "Structonix website homepage"
+        }
       ]
     }
   ],

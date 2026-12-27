@@ -3,12 +3,13 @@
     "id": "alu360",
     "type": "Product",
     "name": "Alu360",
-    "tagline": "Aluminium Calculator, Quotes & Invoices",
-    "description": "Started as a way to speed up one client's quoting. Now a maintained product that window and door fabricators use from design to GST invoice. Full details on the product page.",
+    "tagline": "Cutting List, Quotes, GST Invoices & Accounts",
+    "description": "Software for aluminium window and door makers. Type the size once and get the cutting list with wastage, GST quotation and invoice, plus daily accounts, salary and reports.",
     "tags": [
       "Aluminium Fabrication",
-      "Calculator",
-      "Quotations & Invoicing"
+      "Quotations & Invoicing",
+      "Accounts",
+      "Works offline"
     ],
     "href": "/products/alu360",
     "status": "Live",
@@ -37,18 +38,19 @@
     "id": "smartreports",
     "type": "Product",
     "name": "SmartReports",
-    "tagline": "Reports Without Writing Queries",
-    "description": "A report builder for smart-meter rollout data: start from a ready template, choose rows, columns and dates, and see the table and chart change as you go.",
+    "tagline": "Smart Meter Rollout Reporting",
+    "description": "Turns a smart-meter rollout's data files into progress against target, forecasts, communication analysis, a map and ready-to-download reports. Works offline on your own device.",
     "tags": [
       "Reporting",
       "Dashboards",
-      "No-code",
+      "Maps",
+      "Offline",
       "Smart metering"
     ],
     "href": "/projects/smartreports",
-    "status": "Prototype",
-    "image": "/projects/smartreports/1.jpg",
-    "imageAlt": "SmartReports builder with made-up figures"
+    "status": "Working app",
+    "image": "/projects/smartreports/card.jpg",
+    "imageAlt": "SmartReports overview screen with made-up figures"
   },
   {
     "id": "whatsapp-payslip-sender",

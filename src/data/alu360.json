@@ -2,8 +2,8 @@
   "hero": {
     "eyebrow": "Product",
     "name": "Alu360",
-    "tagline": "The complete tool for aluminium window and door businesses",
-    "description": "Design windows, work out exactly how much material is needed, turn that into a polished customer quotation, and generate a compliant tax invoice, all in one place."
+    "tagline": "Type the size once. Alu360 does the rest.",
+    "description": "Software for aluminium window and door makers. From one measurement you get the cutting list, the quotation, the GST invoice and your daily accounts, with no typing it again."
   },
   "sections": [
     {
@@ -94,8 +94,38 @@
       ]
     },
     {
-      "id": "setup",
       "number": "08",
+      "id": "money",
+      "title": "Money, Dues & Salary",
+      "items": [
+        "One quick form for money received, supplier payments and spending.",
+        "A cash count that flags where the cash did not match.",
+        "See who owes you, how old each due is, and what you owe suppliers.",
+        "Staff salary with part-payments."
+      ]
+    },
+    {
+      "number": "09",
+      "id": "reports",
+      "title": "Reports",
+      "items": [
+        "GST summary, income and expense with profit or loss.",
+        "Customer and supplier statements you can send on WhatsApp.",
+        "Downloads in Excel, PDF and CSV."
+      ]
+    },
+    {
+      "number": "10",
+      "id": "offline",
+      "title": "Phone and Offline Use",
+      "items": [
+        "Install it like an app and use it at the counter or on site.",
+        "The necessary features keep working without a signal; changes are kept on your phone and sync when you are back online."
+      ]
+    },
+    {
+      "id": "setup",
+      "number": "11",
       "title": "Setting Up Your Business Once",
       "items": [
         "A Rate Card page where you set your default prices: aluminium pricing mode and rates, glass rates, hardware rates, rubber/brush/coating rates, usual labor method, overhead, profit margin, tax rate, HSN codes, standard terms & conditions, and your default display unit. Every new quotation then starts pre-filled with your numbers.",
@@ -106,7 +136,7 @@
     },
     {
       "id": "accounts",
-      "number": "09",
+      "number": "12",
       "title": "Accounts & Access",
       "items": [
         "Simple login and registration with your company details.",
@@ -115,7 +145,7 @@
     },
     {
       "id": "experience",
-      "number": "10",
+      "number": "13",
       "title": "A Smooth, Reliable Experience",
       "items": [
         "A responsive layout that works on desktop and mobile. Busy screens like the Quotation Builder, calculator, and document lists adapt to a phone-sized screen instead of just shrinking.",

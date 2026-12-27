@@ -195,33 +195,51 @@
     ]
   },
   "smartreports": {
-    "overview": "SmartReports lets a non-technical user answer questions about a smart-meter rollout without writing queries. It is at prototype stage.",
+    "overview": "SmartReports takes the files a smart-meter rollout already produces and shows where it stands: what is installed, what is left, which meters have gone silent and what to do first.",
     "sector": "Smart metering",
     "year": "2026",
     "challenge": "",
     "outcome": "",
     "highlights": [
-      "Ready templates for common questions",
-      "Live table and chart preview",
-      "Row-by-row matching of two files",
-      "Saved reports managed from Settings"
+      "Progress against award by category, with a forecast finish month",
+      "Meters not communicating, grouped by how long they have been silent",
+      "A map of silent and installed meters",
+      "Findings from comparing the files, such as meters that never worked after fitting",
+      "Standard reports to Excel or PDF, plus your own custom reports",
+      "Add data by dropping a zip file; installs as an app and works offline"
     ],
     "images": [
       {
-        "src": "/projects/smartreports/1.jpg",
-        "alt": "Build a report with a live preview (made-up figures)",
-        "caption": "Build a report with a live preview (made-up figures)"
+        "src": "/projects/smartreports/overview.jpg",
+        "alt": "Overview: progress and forecast (made-up figures)",
+        "caption": "Overview: progress and forecast (made-up figures)"
       },
       {
-        "src": "/projects/smartreports/2.jpg",
-        "alt": "Match two files and check the match rate (made-up figures)",
-        "caption": "Match two files and check the match rate (made-up figures)"
+        "src": "/projects/smartreports/communication.jpg",
+        "alt": "How long meters have been silent, by circle (made-up figures)",
+        "caption": "How long meters have been silent, by circle (made-up figures)"
       },
       {
-        "src": "/projects/smartreports/3.jpg",
-        "alt": "Saved reports managed from Settings",
-        "caption": "Saved reports managed from Settings"
+        "src": "/projects/smartreports/map.jpg",
+        "alt": "Meters that are not communicating, on the map (map © OpenStreetMap contributors) (made-up figures)",
+        "caption": "Meters that are not communicating, on the map (map © OpenStreetMap contributors) (made-up figures)"
+      },
+      {
+        "src": "/projects/smartreports/analysis.jpg",
+        "alt": "What to fix first (made-up figures)",
+        "caption": "What to fix first (made-up figures)"
+      },
+      {
+        "src": "/projects/smartreports/reports.jpg",
+        "alt": "Standard reports (made-up figures)",
+        "caption": "Standard reports (made-up figures)"
       }
+    ],
+    "workflow": [
+      "Add the data files",
+      "Check progress and forecast",
+      "Find silent meters and why",
+      "Download or print the report"
     ]
   }
 }
