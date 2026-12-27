@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { getHome, getServicesPage, type ServicesPageContent, type Service } from "@/lib/content";
+import { getHome, getProjects, getServicesPage, type ServicesPageContent, type Service } from "@/lib/content";
 import { FadeIn } from "@/components/fade-in";
 import { BrandRing } from "@/components/brand-ring";
 import { Reveal } from "@/components/reveal";
 import { Faq } from "@/components/faq";
+import { ProjectsGrid } from "@/components/projects-grid";
 import { IconChip, IconFlow, IconGlobe, IconLayers, IconSpark } from "@/components/icons";
 import { SITE_URL } from "@/lib/site";
 
@@ -106,7 +107,7 @@ function ServiceVisual({ service }: { service: Service }) {
 }
 
 export default async function ServicesPage() {
-  const [data, home] = await Promise.all([getServicesPage(), getHome()]);
+  const [data, home, projects] = await Promise.all([getServicesPage(), getHome(), getProjects()]);
   const { services } = data;
   const jsonLd = buildJsonLd(data);
 
@@ -138,6 +139,12 @@ export default async function ServicesPage() {
                   </a>
                 );
               })}
+              <a
+                href="#work"
+                className="inline-flex items-center rounded-full border border-ink bg-ink px-4 py-2 text-sm font-medium text-white transition-all duration-300 hover:-translate-y-0.5 hover:border-copper hover:bg-copper"
+              >
+                Our work
+              </a>
             </nav>
           </FadeIn>
         </div>
@@ -192,6 +199,21 @@ export default async function ServicesPage() {
           </section>
         );
       })}
+
+      {/* Projects, so visitors can reach them without the footer link */}
+      <section id="work" className="scroll-mt-24 border-t border-ink/10">
+        <div className="mx-auto max-w-6xl px-6 py-20 sm:py-24">
+          <Reveal>
+            <p className={label}>Our work</p>
+            <h2 className="mt-4 font-display text-3xl font-extrabold tracking-tight sm:text-4xl">
+              Products &amp; projects
+            </h2>
+          </Reveal>
+          <div className="mt-10">
+            <ProjectsGrid items={projects} />
+          </div>
+        </div>
+      </section>
 
       {/* How we work */}
       <section className="border-t border-ink/10 bg-white">
