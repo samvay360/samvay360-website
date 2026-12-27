@@ -23,10 +23,13 @@
     "onDark": true
   },
   {
-    "name": "Structonix"
+    "name": "Structonix",
+    "logo": "/clients/structonix.png",
+    "onDark": true
   },
   {
-    "name": "Pixit"
+    "name": "Pixit",
+    "logo": "/clients/pixit.png"
   },
   {
     "name": "Lord Aluminium"
@@ -38,6 +41,7 @@
     "name": "PPCA"
   },
   {
-    "name": "Alum Section Repairs"
+    "name": "Alum Section Repairs",
+    "logo": "/clients/alum-section-repairs.png"
   }
 ]

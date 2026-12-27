@@ -208,6 +208,24 @@
       "Travel"
     ],
     "href": "https://k2kholidays.in/",
-    "status": "Live"
+    "status": "Live",
+    "image": "/projects/k2k-holidays.jpg",
+    "imageAlt": "K2K Holidays website homepage"
+  },
+  {
+    "id": "pixit",
+    "type": "Website",
+    "name": "Pixitt.agency",
+    "tagline": "Creative Video & Motion Studio",
+    "description": "Website for a creative agency producing brand films, social reels, 3D and motion work, with a showreel, a service gallery and a contact section.",
+    "tags": [
+      "Website",
+      "Creative agency",
+      "Motion"
+    ],
+    "href": "https://pixitt-agency-vjcv.vercel.app/",
+    "status": "Live",
+    "image": "/projects/pixit.jpg",
+    "imageAlt": "Pixitt.agency website homepage"
   }
 ]
