@@ -143,7 +143,6 @@ clients.forEach((c, i) =>
     _id: `client-${i + 1}`,
     _type: "client",
     name: c.name,
-    onDark: Boolean(c.onDark),
     ...(c.logo ? { logo: { _type: "image", _sanityAsset: asset(c.logo) } } : {}),
     order: (i + 1) * 10,
   }),

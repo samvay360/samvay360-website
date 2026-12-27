@@ -107,7 +107,7 @@ export type JourneyStep = {
 
 export type Testimonial = { quote: string; name: string; role: string; business: string };
 
-export type Client = { name: string; logo?: string; onDark?: boolean };
+export type Client = { name: string; logo?: string };
 
 export type Alu360Content = {
   hero: { eyebrow: string; name: string; tagline: string; description: string };
@@ -227,7 +227,7 @@ export function getTestimonials(): Promise<Testimonial[]> {
 
 export function getClients(): Promise<Client[]> {
   return fromSanity<Client[]>(
-    groq`*[_type == "client"] | order(order asc){ name, "logo": logo.asset->url, onDark }`,
+    groq`*[_type == "client"] | order(order asc){ name, "logo": logo.asset->url }`,
     () => clientsJson as Client[],
   ).then((clients) => (clients.length ? clients : (clientsJson as Client[])));
 }

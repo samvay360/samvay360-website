@@ -1,44 +1,51 @@
 [
   {
-    "name": "GK Components"
+    "name": "GK Industrial Components",
+    "logo": "/clients/gk-components.png"
   },
   {
-    "name": "PGVCL"
+    "name": "PGVCL",
+    "logo": "/clients/pgvcl.png"
   },
   {
-    "name": "SP Buildcon"
+    "name": "SP Buildcon",
+    "logo": "/clients/sp-buildcon.png"
   },
   {
-    "name": "Sky Enterprise"
+    "name": "Sky Aluminium & Glass",
+    "logo": "/clients/sky.png"
   },
   {
-    "name": "Ananta Extrusion"
+    "name": "Ananta Extrusion",
+    "logo": "/clients/ananta.png"
   },
   {
-    "name": "Ram Krushna Extrusion"
+    "name": "Shree Ram Krishna Aluminium Extrusion",
+    "logo": "/clients/ram-krishna.png"
   },
   {
     "name": "KB Ispat",
-    "logo": "/clients/kb-ispat.png",
-    "onDark": true
+    "logo": "/clients/kb-ispat.png"
   },
   {
     "name": "Structonix",
-    "logo": "/clients/structonix.png",
-    "onDark": true
+    "logo": "/clients/structonix.png"
   },
   {
     "name": "Pixit",
-    "logo": "/clients/pixit.png"
+    "logo": "/clients/pixit.svg"
   },
   {
-    "name": "Lord Aluminium"
+    "name": "Lord Aluminium",
+    "logo": "/clients/lord-aluminium.png"
   },
   {
-    "name": "WindowPalace"
+    "name": "Window Palace",
+    "logo": "/clients/window-palace.png"
   },
   {
-    "name": "PPCA"
+    "name": "PPCA",
+    "logo": "/clients/ppca.png"
   },
   {
     "name": "Alum Section Repairs",

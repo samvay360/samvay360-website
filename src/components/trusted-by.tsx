@@ -1,32 +1,47 @@
 import Image from "next/image";
-import { getClients } from "@/lib/content";
+import { getClients, type Client } from "@/lib/content";
 
-/** Client logos. A client without a logo file shows its name as a wordmark until one is added. */
+/** Client logos in one gliding row. A client without a logo file shows its name until one is added. */
 export async function TrustedBy() {
   const clients = await getClients();
   return (
-    <section aria-labelledby="trusted-by" className="border-b border-ink/10 bg-white">
-      <div className="mx-auto max-w-6xl px-6 py-16">
-        <h2 id="trusted-by" className="text-center font-mono text-xs uppercase tracking-widest text-copper">
-          Trusted by
-        </h2>
-        <ul className="mt-8 flex flex-wrap justify-center gap-3">
-          {clients.map((c) => (
-            <li
-              key={c.name}
-              className={`flex h-20 w-[calc(50%-0.375rem)] items-center justify-center rounded-xl border border-ink/10 px-4 sm:w-44 ${c.logo && c.onDark ? "bg-ink" : "bg-background"}`}
-            >
-              {c.logo ? (
-                <Image src={c.logo} alt={c.name} width={144} height={56} className="max-h-14 w-auto object-contain" />
-              ) : (
-                <span className="text-center font-display text-base font-bold leading-tight tracking-tight text-ink/70">
-                  {c.name}
-                </span>
-              )}
-            </li>
-          ))}
-        </ul>
+    <section aria-labelledby="trusted-by" className="border-b border-ink/10 bg-white py-14">
+      <h2 id="trusted-by" className="text-center font-mono text-xs uppercase tracking-widest text-copper">
+        Trusted by
+      </h2>
+      <div className="logo-strip mt-9 overflow-hidden">
+        <div className="logo-track flex w-max">
+          <LogoList clients={clients} />
+          {/* Second copy makes the loop seamless; hidden from screen readers. */}
+          <LogoList clients={clients} copy />
+        </div>
       </div>
     </section>
+  );
+}
+
+function LogoList({ clients, copy = false }: { clients: Client[]; copy?: boolean }) {
+  return (
+    <ul aria-hidden={copy || undefined} className={`flex items-center ${copy ? "logo-copy" : ""}`}>
+      {clients.map((c) => (
+        <li key={c.name} className="flex h-20 flex-none items-center px-8 sm:px-10">
+          {c.logo ? (
+            <Image
+              src={c.logo}
+              alt={c.name}
+              title={c.name}
+              width={176}
+              height={64}
+              loading="eager"
+              className="h-16 w-auto max-w-[11rem] object-contain"
+            />
+          ) : (
+            <span className="whitespace-nowrap font-display text-lg font-bold tracking-tight text-ink/70">
+              {c.name}
+            </span>
+          )}
+        </li>
+      ))}
+    </ul>
   );
 }
